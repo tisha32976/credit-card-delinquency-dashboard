@@ -51,12 +51,14 @@ Default rate by stage and by months delayed
 August-to-September migration matrix
 Logistic regression (AUC about 0.71) and random forest (AUC about 0.76), both with the latest repayment status (PAY_0) as the top predictor, which supports the dashboard finding that repayment behavior matters more than demographics
 Recommendations
+
 Start collection outreach at the first missed payment (SMA), before the account becomes chronic.
 Monitor customers above 100% utilization and review limit increases for them.
 Build early-warning scores on payment history and utilization, not on age, gender or education.
 Watch Standard customers with weak repayment ratios, since nearly half of defaulters came from the Standard stage.
 
 Limitations
+
 The data is a single six-month snapshot, so migration is measured over one month only (August to September).
 Stages are derived from repayment status codes, not actual days past due. NPA on page 3 (3 or more months delayed) includes SMA-2 and NPA from page 1.
 The NPA group on page 1 has only 141 customers, so its default rate (63.12%) should not be read as a trend.
