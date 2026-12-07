@@ -65,6 +65,8 @@ The NPA group on page 1 has only 141 customers, so its default rate (63.12%) sho
 
 
 Repository structure
+
+
 credit-card-delinquency-dashboard/
 ├── README.md
 ├── data/Credit_Card_Project_Workbook.xlsx
